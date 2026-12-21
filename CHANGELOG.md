@@ -7,6 +7,12 @@ All notable changes to this project are documented here. The format follows
 The release pipeline publishes each version's section below as its GitHub
 release notes, so add a `## [x.y.z] - YYYY-MM-DD` section before tagging.
 
+## [1.2.3] - 2026-12-21
+
+### Security
+
+- Base image pinned to `node:24.24.0-slim`, which carries the 9 December 2026 Node.js security release (17 CVEs, including HTTP/2 and TLS fixes).
+
 ## [1.2.2] - 2026-11-15
 
 ### Fixed

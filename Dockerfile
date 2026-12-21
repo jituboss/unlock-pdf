@@ -1,4 +1,4 @@
-FROM node:24-slim
+FROM node:24.24.0-slim
 
 ARG APP_VERSION=dev
 ARG VCS_REF=unknown
