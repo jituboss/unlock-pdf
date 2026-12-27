@@ -7,6 +7,13 @@ All notable changes to this project are documented here. The format follows
 The release pipeline publishes each version's section below as its GitHub
 release notes, so add a `## [x.y.z] - YYYY-MM-DD` section before tagging.
 
+## [1.2.4] - 2026-12-27
+
+### Security
+
+- Base image moved to `node:24.24.0-trixie-slim` (Debian 13): clears the one critical (zlib CVE-2023-45853, never fixed on Debian 12). `apt-get upgrade` runs at build time.
+- npm, npx and corepack are removed from the final image. They are build tools the runtime never uses, and npm's bundled `tar` carried 23 high-severity CVEs.
+
 ## [1.2.3] - 2026-12-21
 
 ### Security
